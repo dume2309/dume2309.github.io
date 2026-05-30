@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.dume2309.structurapro",
+    "sha256_cert_fingerprints": [
+      "DD:60:6A:EE:61:57:F7:69:9A:FE:B6:D0:BE:56:25:A0:7D:46:A7:4C:63:6C:79:CD:A5:9D:85:82:81:A7:35:D3",
+      "D6:37:EA:CE:FB:F5:E8:AB:7C:83:6E:D1:A3:15:63:71:6F:1C:53:F6:6F:70:DA:CA:C6:11:DC:E9:53:7C:2D:C1"
+    ]
+  }
+}]
