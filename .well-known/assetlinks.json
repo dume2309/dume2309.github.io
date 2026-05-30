@@ -1,11 +1,33 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.dume2309.structurapro",
-    "sha256_cert_fingerprints": [
-      "DD:60:6A:EE:61:57:F7:69:9A:FE:B6:D0:BE:56:25:A0:7D:46:A7:4C:63:6C:79:CD:A5:9D:85:82:81:A7:35:D3",
-      "D6:37:EA:CE:FB:F5:E8:AB:7C:83:6E:D1:A3:15:63:71:6F:1C:53:F6:6F:70:DA:CA:C6:11:DC:E9:53:7C:2D:C1"
-    ]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dume2309.structurapro",
+      "sha256_cert_fingerprints": [
+        "DD:60:6A:EE:61:57:F7:69:9A:FE:B6:D0:BE:56:25:A0:7D:46:A7:4C:63:6C:79:CD:A5:9D:85:82:81:A7:35:D3",
+        "D6:37:EA:CE:FB:F5:E8:AB:7C:83:6E:D1:A3:15:63:71:6F:1C:53:F6:6F:70:DA:CA:C6:11:DC:E9:53:7C:2D:C1"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dumesoftware.locationpro",
+      "sha256_cert_fingerprints": [
+        "6D:00:A6:23:E4:07:78:1F:6C:B4:58:BD:C7:5D:02:FE:9B:AE:5E:5C:43:38:BF:19:F7:38:9D:15:9E:71:EA:D6"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dumesoftware.locationprocloud",
+      "sha256_cert_fingerprints": [
+        "FD:7E:DC:75:E6:91:54:A9:2A:14:5B:EF:8B:B6:BA:E1:C3:58:33:F5:8E:03:62:10:32:43:EE:52:CF:98:AA:15"
+      ]
+    }
   }
-}]
+]
